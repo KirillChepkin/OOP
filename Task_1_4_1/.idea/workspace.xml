@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="21ebaeb2-9073-49d0-8f70-90e19c3953be" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/Assessment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/AssessmentType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/FinalWork.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/GradeBook.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Semester.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/StudyForm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;KirillChepkin&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/KirillChepkin/OOP&quot;,
+    &quot;accountId&quot;: &quot;5a496c1b-a36e-4b33-843f-194c1fb877a6&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.325336923748098E-151" />
+      <entry key="MS500" value="9.212252694576306E-31" />
+      <entry key="S2" value="4.568693650176905E-8" />
+      <entry key="S5" value="0.002354330785202824" />
+      <entry key="S10" value="0.11124973091752066" />
+      <entry key="S30" value="1.8026877295179498" />
+      <entry key="S60" value="3.7814458449740003" />
+      <entry key="M2" value="6.328028646562171" />
+      <entry key="M5" value="18.056398541740453" />
+      <entry key="M10" value="37.10324249616745" />
+      <entry key="M15" value="51.527523125151106" />
+      <entry key="M30" value="80.82320101896048" />
+      <entry key="H1" value="111.6398721865396" />
+      <entry key="H2" value="137.69415978347962" />
+      <entry key="H4" value="155.75714654326958" />
+      <entry key="D1" value="174.68311341992992" />
+      <entry key="W1" value="178.37112798186334" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000000003116112" />
+      <entry key="S5" value="1.0004821797731964" />
+      <entry key="S10" value="1.0328957470544475" />
+      <entry key="S30" value="1.6443128460522458" />
+      <entry key="S60" value="2.425758719057621" />
+      <entry key="M2" value="3.4875639450090157" />
+      <entry key="M5" value="7.309832219980611" />
+      <entry key="M10" value="13.558497052333902" />
+      <entry key="M15" value="19.135092955550036" />
+      <entry key="M30" value="32.77195145682737" />
+      <entry key="H1" value="48.761224764329384" />
+      <entry key="H2" value="62.52459289478034" />
+      <entry key="H4" value="71.98801931065418" />
+      <entry key="D1" value="81.7840976253396" />
+      <entry key="W1" value="83.67762513685511" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.455503603868261E-4" />
+      <entry key="MS500" value="0.22251893331312408" />
+      <entry key="S2" value="0.6868181419068664" />
+      <entry key="S5" value="0.8628147084747042" />
+      <entry key="S10" value="1.0600815265132573" />
+      <entry key="S30" value="3.3581067190662592" />
+      <entry key="S60" value="6.127049478864556" />
+      <entry key="M2" value="9.754150432994546" />
+      <entry key="M5" value="25.3078894650144" />
+      <entry key="M10" value="50.603581478349255" />
+      <entry key="M15" value="70.60780619111344" />
+      <entry key="M30" value="113.55007232638637" />
+      <entry key="H1" value="160.36897209435617" />
+      <entry key="H2" value="200.1987131566838" />
+      <entry key="H4" value="227.73380103038892" />
+      <entry key="D1" value="256.4650869508549" />
+      <entry key="W1" value="262.048443354269" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MttNFnf0Ivxx3XBDD0wrDfeUse" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Task__1__4__1&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="21ebaeb2-9073-49d0-8f70-90e19c3953be" name="Changes" comment="" />
+      <created>1796181650630</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796181650630</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
