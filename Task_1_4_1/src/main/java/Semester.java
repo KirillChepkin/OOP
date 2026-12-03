@@ -1,12 +1,18 @@
 import lombok.Getter;
+import lombok.Setter;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class Semester {
     @Getter
-    private int number;
+    private final int number;
     @Getter
-    private List<Assessment> assessments;
+    private final List<Assessment> assessments = new ArrayList<>();
+
+    public Semester(int number) {
+        this.number = number;
+    }
 
     public void addAssessment(Assessment assessment) {
         assessments.add(assessment);
@@ -16,8 +22,9 @@ public class Semester {
         return assessments.stream()
                 .filter(assessment ->
                         assessment.getType() == AssessmentType.EXAM)
-                .noneMatch(assessment ->
-                        assessment.getLastGrade() == Grade.SATISFACTORY);
+                .allMatch(assessment ->
+                        assessment.getLastGrade() == Grade.GOOD
+                                || assessment.getLastGrade() == Grade.EXCELLENT);
     }
 
     public double computeAverageGrade() {
@@ -29,5 +36,30 @@ public class Semester {
             accumulator += assessment.getLastGrade().getValue();
         }
         return accumulator / assessments.size();
+    }
+
+    public boolean qualifiesForScholarship() {
+        return !assessments.isEmpty()
+                && assessments.stream()
+                .allMatch(Assessment::allowsScholarship);
+    }
+
+    public boolean qualifiesForIncreasedScholarship() {
+        return !assessments.isEmpty()
+                && assessments.stream()
+                .allMatch(Assessment::allowsIncreasedScholarship);
+    }
+
+    public long countExcellentGrades() {
+        return assessments.stream()
+                .filter(assessment ->
+                        assessment.getLastGrade() == Grade.EXCELLENT)
+                .count();
+    }
+
+    public boolean hasSatisfactoryGrades() {
+        return assessments.stream()
+                .anyMatch(assessment ->
+                        assessment.getLastGrade() == Grade.SATISFACTORY);
     }
 }

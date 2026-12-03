@@ -1,3 +1,4 @@
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -10,6 +11,9 @@ public class GradeBook {
     private final List<Semester> semesters = new ArrayList<>();
     @Setter
     private FinalWork finalWork;
+    @Getter
+    @Setter
+    private int totalAssessments;
 
     public void addSemester(Semester semester) {
         semesters.add(semester);
@@ -24,18 +28,57 @@ public class GradeBook {
     }
 
     public double calculateAverageGrade() {
-        double accumulator = 0;
-        for (Semester semester : semesters) {
-            accumulator += semester.computeAverageGrade();
-        }
-        return accumulator / semesters.size();
+        return semesters.stream()
+                .flatMap(semester -> semester.getAssessments().stream())
+                .map(Assessment::getLastGrade)
+//                .filter(grade -> grade != null)
+                .mapToInt(Grade::getValue)
+                .average()
+                .orElse(0.0);
     }
 
-    public boolean canGetRedDiploma() {
+    public Semester getCurrentSemester() {
+        return semesters.stream()
+                .max(Comparator.comparingInt(Semester::getNumber))
+                .orElse(null);
+    }
 
+    public boolean canGetScholarship() {
+        Semester currentSemester = getCurrentSemester();
+
+        return currentSemester != null
+                && currentSemester.qualifiesForScholarship();
     }
 
     public boolean canGetIncreasedScholarship() {
+        Semester currentSemester = getCurrentSemester();
 
+        return currentSemester != null
+                && currentSemester.qualifiesForIncreasedScholarship();
+    }
+
+    public boolean canGetRedDiploma() {
+        if (semesters.isEmpty() || totalAssessments <= 0) {
+            return false;
+        }
+
+        boolean hasSatisfactoryGrades = semesters.stream()
+                .anyMatch(Semester::hasSatisfactoryGrades);
+
+        if (hasSatisfactoryGrades) {
+            return false;
+        }
+
+        long excellentGrades = semesters.stream()
+                .mapToLong(Semester::countExcellentGrades)
+                .sum();
+
+        if (finalWork == null) {
+            excellentGrades++;
+        } else if (finalWork.getGrade() != Grade.EXCELLENT) {
+            return false;
+        }
+
+        return (double) excellentGrades / totalAssessments >= 0.75;
     }
 }
