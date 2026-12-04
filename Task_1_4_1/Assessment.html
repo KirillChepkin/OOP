@@ -83,6 +83,7 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">Assessment</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
+<div class="block">Represents an academic assessment and stores its grades.</div>
 </div>
 </section>
 <section class="summary">
@@ -97,7 +98,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(java.lang.String,AssessmentType)" class="member-name-link">Assessment</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;subjectName,
  <a href="AssessmentType.html" title="enum class in Unnamed Package">AssessmentType</a>&nbsp;type)</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Creates an assessment for the specified subject and type.</div>
+</div>
 </div>
 </section>
 </li>
@@ -114,16 +117,24 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addAttempt(Grade)" class="member-name-link">addAttempt</a><wbr>(<a href="Grade.html" title="enum class in Unnamed Package">Grade</a>&nbsp;grade)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Adds a new grade attempt.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#allowsIncreasedScholarship()" class="member-name-link">allowsIncreasedScholarship</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Checks whether the latest grade qualifies for an increased scholarship.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#allowsScholarship()" class="member-name-link">allowsScholarship</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Checks whether the latest grade qualifies for an ordinary scholarship.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Grade.html" title="enum class in Unnamed Package">Grade</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLastGrade()" class="member-name-link">getLastGrade</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Returns the grade from the latest attempt.</div>
+</div>
 </div>
 </div>
 </div>
@@ -147,6 +158,12 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Assessment</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;subjectName,
  <a href="AssessmentType.html" title="enum class in Unnamed Package">AssessmentType</a>&nbsp;type)</span></div>
+<div class="block">Creates an assessment for the specified subject and type.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>subjectName</code> - name of the subject</dd>
+<dd><code>type</code> - type of the assessment</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -163,6 +180,11 @@ loadScripts(document, 'script');</script>
 <h3>getLastGrade</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Grade.html" title="enum class in Unnamed Package">Grade</a></span>&nbsp;<span class="element-name">getLastGrade</span>()</div>
+<div class="block">Returns the grade from the latest attempt.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>the latest grade, or null if there are no attempts</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -171,6 +193,11 @@ loadScripts(document, 'script');</script>
 <h3>addAttempt</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">addAttempt</span><wbr><span class="parameters">(<a href="Grade.html" title="enum class in Unnamed Package">Grade</a>&nbsp;grade)</span></div>
+<div class="block">Adds a new grade attempt.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>grade</code> - grade received in the attempt</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -179,6 +206,11 @@ loadScripts(document, 'script');</script>
 <h3>allowsScholarship</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">allowsScholarship</span>()</div>
+<div class="block">Checks whether the latest grade qualifies for an ordinary scholarship.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>true if the latest grade is GOOD or EXCELLENT</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -187,6 +219,11 @@ loadScripts(document, 'script');</script>
 <h3>allowsIncreasedScholarship</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">allowsIncreasedScholarship</span>()</div>
+<div class="block">Checks whether the latest grade qualifies for an increased scholarship.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>true if the latest grade meets the requirements for the assessment type</dd>
+</dl>
 </div>
 </section>
 </li>
