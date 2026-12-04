@@ -31,6 +31,7 @@ class SemesterTest {
         Assessment assessment = new Assessment(
                 "Mathematics", AssessmentType.EXAM);
 
+
         semester.addAssessment(assessment);
 
         assertEquals(1, semester.getAssessments().size());
