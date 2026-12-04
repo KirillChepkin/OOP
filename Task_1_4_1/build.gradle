@@ -42,8 +42,7 @@ jacocoTestReport {
     }
     classDirectories.setFrom(files(classDirectories.files.collect {
         fileTree(dir: it, exclude: [
-                'main/Main.class',
-                'graph/Graph.class'
+                'Main.class'
         ])
     }))
 }
