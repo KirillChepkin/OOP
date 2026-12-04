@@ -86,6 +86,8 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">GradeBook</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
+<div class="block">Represents a student's grade book and provides methods for
+managing semesters and evaluating academic achievements.</div>
 </div>
 </section>
 <section class="summary">
@@ -116,25 +118,39 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addSemester(Semester)" class="member-name-link">addSemester</a><wbr>(<a href="Semester.html" title="class in Unnamed Package">Semester</a>&nbsp;semester)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Adds a semester to the grade book.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>double</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#calculateAverageGrade()" class="member-name-link">calculateAverageGrade</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Calculates the average of all available latest assessment grades.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#canGetIncreasedScholarship()" class="member-name-link">canGetIncreasedScholarship</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Checks whether the student qualifies for an increased scholarship.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#canGetRedDiploma()" class="member-name-link">canGetRedDiploma</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Checks whether the student can receive a red diploma.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#canGetScholarship()" class="member-name-link">canGetScholarship</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Checks whether the student qualifies for an ordinary scholarship.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Semester.html" title="class in Unnamed Package">Semester</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getCurrentSemester()" class="member-name-link">getCurrentSemester</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Returns the semester with the highest semester number.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="Semester.html" title="class in Unnamed Package">Semester</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLastTwoSemesters()" class="member-name-link">getLastTwoSemesters</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Returns the two most recent semesters.</div>
+</div>
 </div>
 </div>
 </div>
@@ -173,6 +189,11 @@ loadScripts(document, 'script');</script>
 <h3>addSemester</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">addSemester</span><wbr><span class="parameters">(<a href="Semester.html" title="class in Unnamed Package">Semester</a>&nbsp;semester)</span></div>
+<div class="block">Adds a semester to the grade book.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>semester</code> - semester to add</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -181,6 +202,11 @@ loadScripts(document, 'script');</script>
 <h3>getLastTwoSemesters</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Semester.html" title="class in Unnamed Package">Semester</a>&gt;</span>&nbsp;<span class="element-name">getLastTwoSemesters</span>()</div>
+<div class="block">Returns the two most recent semesters.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>list containing up to two semesters ordered by descending number</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -189,6 +215,11 @@ loadScripts(document, 'script');</script>
 <h3>calculateAverageGrade</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">calculateAverageGrade</span>()</div>
+<div class="block">Calculates the average of all available latest assessment grades.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>average grade, or 0.0 if no grades are available</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -197,6 +228,11 @@ loadScripts(document, 'script');</script>
 <h3>getCurrentSemester</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Semester.html" title="class in Unnamed Package">Semester</a></span>&nbsp;<span class="element-name">getCurrentSemester</span>()</div>
+<div class="block">Returns the semester with the highest semester number.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>current semester, or null if the grade book is empty</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -205,6 +241,11 @@ loadScripts(document, 'script');</script>
 <h3>canGetScholarship</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">canGetScholarship</span>()</div>
+<div class="block">Checks whether the student qualifies for an ordinary scholarship.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>true if the student qualifies for a scholarship</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -213,6 +254,11 @@ loadScripts(document, 'script');</script>
 <h3>canGetIncreasedScholarship</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">canGetIncreasedScholarship</span>()</div>
+<div class="block">Checks whether the student qualifies for an increased scholarship.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>true if the student qualifies for an increased scholarship</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -221,6 +267,11 @@ loadScripts(document, 'script');</script>
 <h3>canGetRedDiploma</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">canGetRedDiploma</span>()</div>
+<div class="block">Checks whether the student can receive a red diploma.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>true if the student meets the red diploma requirements</dd>
+</dl>
 </div>
 </section>
 </li>
