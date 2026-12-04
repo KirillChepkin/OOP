@@ -1,8 +1,16 @@
-import org.junit.jupiter.api.Test;
 import java.util.List;
 
-import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+/**
+ * Tests for the GradeBook class.
+ */
 class GradeBookTest {
 
     @Test
@@ -224,7 +232,7 @@ class GradeBookTest {
     }
 
     @Test
-    void cannotGetRedDiplomaWhenThereIsASatisfactoryGrade() {
+    void cannotGetRedDiplomaWhenThereIsOneSatisfactoryGrade() {
         GradeBook gradeBook = new GradeBook();
         Semester semester = new Semester(1);
 
