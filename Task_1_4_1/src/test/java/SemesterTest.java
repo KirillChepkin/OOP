@@ -1,7 +1,14 @@
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertSame;
+
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests for the Semester class.
+ */
 class SemesterTest {
 
     @Test
@@ -121,8 +128,7 @@ class SemesterTest {
     }
 
     @Test
-    void qualifiesForIncreasedScholarshipWhenAllExamsAreExcellent()
-    {
+    void qualifiesForIncreasedScholarshipWhenAllExamsAreExcellent() {
         Semester semester = new Semester(1);
         semester.addAssessment(createAssessment(
                 AssessmentType.EXAM, Grade.EXCELLENT));
