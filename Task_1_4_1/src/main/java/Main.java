@@ -24,7 +24,7 @@ public class Main {
         gradeBook.addSemester(semester2);
         Student student = new Student(
                 "Ivan Ivanov",
-                "FIT-101",
+                "25214",
                 StudyForm.PAID,
                 gradeBook
         );

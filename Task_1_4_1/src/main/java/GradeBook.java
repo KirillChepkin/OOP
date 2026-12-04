@@ -12,7 +12,7 @@ public class GradeBook {
     private FinalWork finalWork;
     @Getter
     @Setter
-    private int totalAssessments;
+    private int totalAssessments = 0;
 
     public void addSemester(Semester semester) {
         semesters.add(semester);
@@ -30,7 +30,7 @@ public class GradeBook {
         return semesters.stream()
                 .flatMap(semester -> semester.getAssessments().stream())
                 .map(Assessment::getLastGrade)
-//                .filter(grade -> grade != null)
+                .filter(grade -> grade != null)
                 .mapToInt(Grade::getValue)
                 .average()
                 .orElse(0.0);
@@ -57,7 +57,7 @@ public class GradeBook {
     }
 
     public boolean canGetRedDiploma() {
-        if (semesters.isEmpty() || totalAssessments <= 0) {
+        if (totalAssessments <= 0 || semesters.isEmpty()) {
             return false;
         }
 
@@ -68,16 +68,30 @@ public class GradeBook {
             return false;
         }
 
+        long completedAssessments = semesters.stream()
+                .flatMap(semester -> semester.getAssessments().stream())
+                .filter(assessment -> assessment.getLastGrade() != null)
+                .count();
+
         long excellentGrades = semesters.stream()
                 .mapToLong(Semester::countExcellentGrades)
                 .sum();
 
-        if (finalWork == null) {
+        if (finalWork != null) {
+            if (!finalWork.isExcellent()) {
+                return false;
+            }
             excellentGrades++;
-        } else if (finalWork.getGrade() != Grade.EXCELLENT) {
+            completedAssessments++;
+        }
+
+        long remainingAssessments = totalAssessments - completedAssessments;
+
+        if (remainingAssessments < 0) {
             return false;
         }
 
-        return (double) excellentGrades / totalAssessments >= 0.75;
+        return (double) (excellentGrades + remainingAssessments)
+                / totalAssessments >= 0.75;
     }
 }
