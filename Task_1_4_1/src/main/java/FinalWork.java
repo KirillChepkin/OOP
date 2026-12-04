@@ -1,6 +1,9 @@
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 
+/**
+ * A class that holds information about final work.
+ */
 @AllArgsConstructor
 public class FinalWork {
     @Getter
