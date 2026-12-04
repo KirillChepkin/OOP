@@ -1,12 +1,11 @@
-import java.util.List;
-
-import org.junit.jupiter.api.Test;
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
+import org.junit.jupiter.api.Test;
 
 /**
  * Tests for the GradeBook class.
@@ -77,7 +76,7 @@ class GradeBookTest {
 
     @Test
     void calculatesAverageGradeAcrossAllAssessments() {
-        GradeBook gradeBook = new GradeBook();
+        final GradeBook gradeBook = new GradeBook();
         Semester first = new Semester(1);
         Semester second = new Semester(2);
 
