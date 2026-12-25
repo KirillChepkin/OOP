@@ -1,0 +1,81 @@
+import markdown.Document;
+import markdown.Text;
+import markdown.blockelements.*;
+import markdown.blockelements.tableitems.*;
+import markdown.inlineelements.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Document document = Document.builder()
+                .element(Heading.builder()
+                        .level(1)
+                        .element(PlainText.builder().content("Markdown Demo").build())
+                        .build())
+                .element(Paragraph.builder()
+                        .content(Text.builder()
+                                .element(PlainText.builder().content("Hello, ").build())
+                                .element(Bold.builder()
+                                        .content(Text.builder()
+                                                .element(PlainText.builder().content("world").build())
+                                                .build())
+                                        .build())
+                                .element(PlainText.builder().content("! Visit ").build())
+                                .element(Link.builder()
+                                        .label(Text.builder()
+                                                .element(PlainText.builder().content("GitHub").build())
+                                                .build())
+                                        .url("https://github.com")
+                                        .build())
+                                .build())
+                        .build())
+                .element(MarkdownList.builder()
+                        .ordered(false)
+                        .item(java.util.List.of(
+                                PlainText.builder().content("First item").build()))
+                        .item(java.util.List.of(
+                                PlainText.builder().content("Second item").build()))
+                        .build())
+                .element(Task.builder()
+                        .completed(true)
+                        .element(PlainText.builder().content("Implement Markdown elements").build())
+                        .build())
+                .element(Blockquote.builder()
+                        .block(Paragraph.builder()
+                                .content(Text.builder()
+                                        .element(Italic.builder()
+                                                .content(Text.builder()
+                                                        .element(PlainText.builder()
+                                                                .content("A simple Markdown quote")
+                                                                .build())
+                                                        .build())
+                                                .build())
+                                        .build())
+                                .build())
+                        .build())
+                .element(Table.builder()
+                        .header(TableRow.builder()
+                                .cell(TableCell.builder()
+                                        .element(PlainText.builder().content("Name").build())
+                                        .build())
+                                .cell(TableCell.builder()
+                                        .element(PlainText.builder().content("Language").build())
+                                        .build())
+                                .build())
+                        .row(TableRow.builder()
+                                .cell(TableCell.builder()
+                                        .element(PlainText.builder().content("Java").build())
+                                        .build())
+                                .cell(TableCell.builder()
+                                        .element(PlainText.builder().content("Programming").build())
+                                        .build())
+                                .build())
+                        .build())
+                .element(CodeBlock.builder()
+                        .language("java")
+                        .code("System.out.println(\"Hello, Markdown!\");")
+                        .build())
+                .build();
+
+        System.out.println(document.serialize());
+    }
+}
