@@ -1,5 +1,4 @@
 import java.util.List;
-
 import markdown.Document;
 import markdown.Text;
 import markdown.blockelements.Blockquote;
