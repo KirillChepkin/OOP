@@ -1,13 +1,17 @@
 package markdown;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+
 import markdown.blockelements.CodeBlock;
 import markdown.blockelements.Heading;
 import markdown.blockelements.Paragraph;
 import markdown.inlineelements.PlainText;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests serialization and equality of Markdown documents.
+ */
 class DocumentTest {
 
     @Test
