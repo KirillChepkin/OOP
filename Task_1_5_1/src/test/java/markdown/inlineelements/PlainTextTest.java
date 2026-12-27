@@ -1,9 +1,13 @@
 package markdown.inlineelements;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests serialization and equality of plain Markdown text.
+ */
 class PlainTextTest {
 
     @Test
