@@ -1,4 +1,3 @@
-
 package markdown.blockelements;
 
 import org.junit.jupiter.api.Test;
