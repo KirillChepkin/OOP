@@ -1,12 +1,15 @@
 package markdown.blockelements;
 
-import org.junit.jupiter.api.Test;
+import static markdown.blockelements.BlockTestUtils.plainText;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
-import static markdown.blockelements.BlockTestUtils.plainText;
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests serialization and equality of Markdown lists.
+ */
 class MarkdownListTest {
 
     @Test

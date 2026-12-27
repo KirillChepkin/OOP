@@ -1,10 +1,14 @@
 package markdown.blockelements;
 
+import static markdown.blockelements.BlockTestUtils.plainText;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+
 import org.junit.jupiter.api.Test;
 
-import static markdown.blockelements.BlockTestUtils.plainText;
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests serialization and equality of Markdown tasks.
+ */
 class TaskTest {
 
     @Test

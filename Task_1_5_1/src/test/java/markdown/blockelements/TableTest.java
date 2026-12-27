@@ -1,10 +1,14 @@
 package markdown.blockelements;
 
+import static markdown.blockelements.BlockTestUtils.row;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+
 import org.junit.jupiter.api.Test;
 
-import static markdown.blockelements.BlockTestUtils.row;
-import static org.junit.jupiter.api.Assertions.*;
-
+/**
+ * Tests serialization and equality of Markdown tables.
+ */
 class TableTest {
 
     @Test
