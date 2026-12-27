@@ -1,11 +1,14 @@
 package markdown.blockelements;
 
+import static markdown.blockelements.BlockTestUtils.text;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
+
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.assertNotEquals;
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static markdown.blockelements.BlockTestUtils.text;
-
+/**
+ * Tests serialization and equality of Markdown blockquotes.
+ */
 class BlockquoteTest {
 
     @Test
@@ -15,8 +18,10 @@ class BlockquoteTest {
                 .block(Paragraph.builder().content(text("Second line")).build())
                 .build();
 
-        assertEquals("> First line\n> \n> Second line",
-                blockquote.serialize());
+        assertEquals(
+                "> First line\n> \n> Second line",
+                blockquote.serialize()
+        );
     }
 
     @Test
