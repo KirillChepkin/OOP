@@ -1,9 +1,14 @@
+
 package markdown.blockelements;
 
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
+/**
+ * Tests serialization and equality of code blocks.
+ */
 class CodeBlockTest {
 
     @Test

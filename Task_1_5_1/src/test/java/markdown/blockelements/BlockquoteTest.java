@@ -1,9 +1,11 @@
+
 package markdown.blockelements;
 
 import org.junit.jupiter.api.Test;
 
 import static markdown.blockelements.BlockTestUtils.text;
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 class BlockquoteTest {
 
